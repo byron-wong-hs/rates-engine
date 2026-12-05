@@ -1,6 +1,6 @@
 # Rates Quant Engine
 
-Interest rate derivatives pricing and model validation library in Python (Cubic Spline Bootstrapping, 1-Factor Hull-White, Trinomial Tree, Callable Bond OAS, Bermudan Swaptions, and Normal SABR).
+Interest rate derivatives pricing and model validation library in Python (Cubic Spline Bootstrapping, 1-Factor Hull-White, Trinomial Tree, Callable Bond OAS, Bermudan Swaptions, and SABR).
 
 ## Validation Plots
 
